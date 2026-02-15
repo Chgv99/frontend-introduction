@@ -12,7 +12,7 @@ export default function HomeContent() {
     <MainContent title={dict.home.title}>
       <p className="mb-10">{dict.home.welcome}</p>
       <Button
-        onClick={() => router.push('/test')}
+        onClick={() => router.push('/table')}
       >
         {dict.home.goToTable}
       </Button>
