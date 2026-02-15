@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import Header from "@/components/ui/header";
-import { Footer } from "@/components/ui/footer";
+import { getDictionary } from "./dictionaries";
+import { LanguageProvider } from "@/context/LanguageProvider";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -19,17 +19,24 @@ export const metadata: Metadata = {
   description: "Creado con Next.js",
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
+  params
 }: Readonly<{
-  children: React.ReactNode;
+  children: React.ReactNode
+  params: Promise<{ lang: string }>
 }>) {
+  const { lang } = await params;
+  const dict = await getDictionary(lang);
+
   return (
-    <html lang="en">
+    <html lang={lang}>
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        {children}
+        <LanguageProvider dictionary={dict}>
+          {children}
+        </LanguageProvider>
       </body>
     </html>
   );

@@ -1,0 +1,10 @@
+{
+    "home": {
+        "title": "Frontend Introduction",
+        "welcome": "Welcome! This project is for you to inspect and play with. It will help you undersand core concepts of the frontend development.",
+        "goToTable": "Go to table"
+    },
+    "footer": {
+        "madeWith": "Made with"
+    }
+}
