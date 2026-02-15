@@ -1,11 +1,5 @@
-// 'use client';
-
 import { Footer } from "@/components/ui/footer";
-import { notFound } from "next/navigation";
-import { getDictionary, hasLocale } from "./dictionaries";
 import HomeContent from "./home-content";
-import useTranslate from "@/hooks/useTranslate";
-import { useDictionary } from "@/hooks/useDictionary";
 
 export default async function Home({ params }: PageProps<'/[lang]'>) {
   return (
