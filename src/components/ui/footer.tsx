@@ -7,7 +7,7 @@ export function Footer() {
   const dict = useDictionary();
 
   return (
-    <div className="w-full flex">
+    <div className="w-full flex p-10">
       <h1 className="flex-1 text-lg"></h1>
       <div className="w-auto justify-items-center">
         <p className="font-light">{dict.footer.madeWith}:</p>

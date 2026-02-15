@@ -4,6 +4,7 @@
         "welcome": "¡Bienvenido! Este proyecto está pensado para que lo inspecciones y juegues con él. Te ayudará a entender conceptos fundamentales del desarrollo frontend.",
         "goToTable": "Ir a la tabla"
     },
+    "goBack": "Volver",
     "footer": {
         "madeWith": "Hecho con"
     }
