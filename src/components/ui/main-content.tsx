@@ -8,7 +8,7 @@ interface MainContextProps {
 
 export default function MainContent({ title, children }: MainContextProps) {
   return (
-    <main className="h-full">
+    <main className="h-auto">
       <Title text={title} />
       {children}
     </main>
